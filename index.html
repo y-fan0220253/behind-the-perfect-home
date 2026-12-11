@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#eee1d4">
   <meta name="description" content="Behind the Perfect Home. A collaged home imagined from 24 Rednote posts, told through everyday objects and small stories.">
-  <title>Behind the Perfect Home · Interactive research</title>
+  <title>Behind the Perfect Home</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -38,7 +38,8 @@
   </header>
   <div class="hud-bottom">
     <p class="direction-hint" id="direction-hint">Follow an arrow, or find something that catches your eye.</p>
-    <span class="hud-index">A HOME OF MANY STORIES</span>
+    <button type="button" id="finish-visit" class="end-visit-link">FINISH YOUR VISIT ↗</button>
+    <span id="stories-explored" class="hud-index" aria-live="polite">0 / 7 STORIES EXPLORED</span>
   </div>
  </main>
 
@@ -53,11 +54,31 @@
    </div>
  </section>
 
+
+ <!-- A short, visible research context screen after the poetic opening. -->
+ <section id="data-intro" class="data-intro" role="dialog" aria-modal="true" aria-labelledby="data-title" hidden>
+  <div class="data-frame">
+   <div class="data-topline"><span>BEHIND THE PERFECT HOME</span><span>BEFORE YOU ENTER · 01 / 02</span></div>
+   <div class="data-head">
+    <h2 id="data-title">Who has time to keep a home perfect?</h2>
+    <p class="data-lead">In China, unpaid household work and care do not take the same amount of time for everyone.</p>
+   </div>
+   <div class="data-main" aria-label="Average daily time spent on unpaid labour among participants in China, 2024">
+    <div class="data-stat"><span class="who">Women</span><strong class="big-num">3:29<span>h / day</span></strong><div class="line" aria-hidden="true"><i style="width:100%"></i></div><p class="data-context">Among women who participated in unpaid work</p></div>
+    <div class="data-stat male"><span class="who">Men</span><strong class="big-num">1:52<span>h / day</span></strong><div class="line" aria-hidden="true"><i></i></div><p class="data-context">Among men who participated in unpaid work</p></div>
+   </div>
+   <div class="data-secondary"><p>In a separate study of China's 2018 data, the daily <strong>gender gap</strong> in unpaid care was <strong>21 min</strong> among unmarried people and <strong>152 min</strong> among married people.</p></div>
+   <p class="data-sources">Sources: <a href="https://www.stats.gov.cn/english/PressRelease/202411/t20241115_1957437.html" target="_blank" rel="noopener noreferrer">National Bureau of Statistics of China, 2024 ↗</a> · <a href="https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@asia/@ro-bangkok/@ilo-beijing/documents/publication/wcms_901459.pdf" target="_blank" rel="noopener noreferrer">UN Women &amp; ILO, 2023 ↗</a>. The studies use different measures; neither describes the 24 posts in this home.</p>
+   <p class="data-uk">For a UK audience: ONS reported 57 minutes more unpaid work per day for women than men in March 2024. It is not directly comparable with the China figures. <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringprogresswellbeingandbeyondgdpintheuk/june2026" target="_blank" rel="noopener noreferrer">ONS ↗</a></p>
+   <div class="data-actions"><button id="data-back" class="data-back" type="button">← BACK TO INTRODUCTION</button><button id="data-continue" class="data-continue" type="button">ENTER THE HOUSE ↗</button></div>
+  </div>
+ </section>
+
  <section id="case-overlay" class="case-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="case-title">
    <div class="case-room-backdrop" id="case-room-backdrop" aria-hidden="true"></div>
    <div class="case-shell">
      <header class="case-head">
-       <div class="case-breadcrumb"><span id="case-location">BALCONY</span><span class="tiny-separator">/</span><span id="case-id-head">STORY 01</span><span class="case-head-sub">LITTLE STORIES, BIG FEELINGS</span></div>
+       <div class="case-breadcrumb"><span id="case-location">BALCONY</span><span class="tiny-separator">/</span><span id="case-id-head">STORY 01</span><span class="case-head-sub">SEVEN SELECTED STORIES</span></div>
        <button id="case-close" class="overlay-close" type="button" aria-label="Close case and return to the room">×</button>
      </header>
      <div class="case-main">
@@ -94,9 +115,26 @@
     <header class="research-header"><span>BEHIND THE SCENES</span><button id="close-research" type="button" aria-label="Close research notes">×</button></header>
     <div class="research-body">
       <span class="research-mini">ABOUT THIS LITTLE HOME</span>
-      <h2 id="research-title">A little home.<br>Many lives.</h2>
-      <div class="research-lead"><p>Think of this home as a collage. Its rooms bring together 24 public Rednote posts from different creators. They are separate stories, not one family living behind these doors.</p><p>You can follow the little objects to seven illustrated moments: funny, familiar, ordinary, or unexpectedly revealing. The research notes are here if you want to peek behind the pictures.</p></div>
+      <h2 id="research-title">24 posts.<br>Different lives.</h2>
+      <div class="research-lead"><p>This apartment is an editorial reconstruction made from 24 selected public Rednote posts. Each account comes from a different creator. The rooms do not represent a single household.</p><p>Seven illustrated encounters are presented alongside a wider archive. Two additional short accounts explore how women describe marriage and motherhood in their own terms.</p></div>
       <div class="research-numbers" aria-label="Research scope"><div><strong>24</strong><span>PUBLIC POSTS<br>DIFFERENT CREATORS</span></div><div><strong>07</strong><span>ILLUSTRATED<br>ENCOUNTERS</span></div><div><strong>05</strong><span>CONNECTED<br>SPACES</span></div></div>
+      <div class="research-divider"></div>
+      <section class="research-context" aria-label="Social context and time-use research">
+        <span class="research-mini">DOMESTIC WORK IN CONTEXT</span>
+        <h3>What happens beyond these posts?</h3>
+        <p class="context-intro">The posts are individual, edited accounts. These studies offer a wider context for looking at expectations around housework and care; they do not establish the circumstances of any particular creator.</p>
+        <div class="context-item">
+          <p class="context-source">CHINA · 2024</p>
+          <p>Among people who undertook unpaid labour, women spent an average of <strong>3 hours 29 minutes</strong> per day, compared with <strong>1 hour 52 minutes</strong> for men.</p>
+          <a href="https://www.stats.gov.cn/english/PressRelease/202411/t20241115_1957437.html" target="_blank" rel="noopener noreferrer">National Bureau of Statistics of China, 2024 ↗</a>
+        </div>
+        <div class="context-item">
+          <p class="context-source">CHINA · 2018 DATA</p>
+          <p>A UN Women–ILO study found an unpaid care-work gender gap of <strong>21 minutes per day</strong> among unmarried people and <strong>152 minutes</strong> among married people. These figures describe groups, not the creators in this exhibition.</p>
+          <a href="https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@asia/@ro-bangkok/@ilo-beijing/documents/publication/wcms_901459.pdf" target="_blank" rel="noopener noreferrer">UN Women &amp; ILO, 2023, p. 22 ↗</a>
+        </div>
+        <p class="context-uk">For visitors in the UK: an ONS report found that women spent 57 minutes more per day on unpaid work than men in March 2024. The UK and Chinese figures use different measures and should not be directly compared. <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringprogresswellbeingandbeyondgdpintheuk/june2026" target="_blank" rel="noopener noreferrer">ONS, 2026 ↗</a></p>
+      </section>
       <div class="research-divider"></div>
       <div class="method-grid">
         <div><h3>What was selected</h3><p>A non-random, retrospectively grouped collection of posts about cooking, cleaning, parenting, maintenance and shared household tasks. The seven encounters illustrated in this site are only part of that set.</p></div>
@@ -113,18 +151,38 @@
       </div>
       <div class="research-divider"></div>
       <div class="platform-note">
-        <span class="research-mini">WHAT REDNOTE ADDS</span>
-        <h3>The post is not the whole account.</h3>
-        <p>In C011, a shopping video brings childcare and consumption into the same polished lifestyle story; documented readers ask about fashion items. In C001, a husband’s unusual laundry method produces conflicting comments. In C015, a creator reply reveals a daily robot-vacuum routine not visible in a tidy-room photograph.</p>
-        <p>These are observations about <em>this small set of posts and interactions</em>—not claims about every Rednote user or a measured recommendation algorithm.</p>
+        <span class="research-mini">WHY REDNOTE?</span>
+        <h3>A post can hold more than one role.</h3>
+        <p>I selected Rednote because images, captions and conversations with readers appear together. A creator might share care for a child, personal interests and an interest in fashion in the same post. In the shopping story, both family preferences and a discussion of a handbag are part of how she presents herself.</p>
+        <p>These 24 posts are a close reading of selected accounts and comment threads. They are <strong>not</strong> evidence of one online community or of a particular recommendation algorithm. The connection between the households is one I created through this imagined home.</p>
       </div>
       <div class="research-divider"></div>
-      <div class="archive-topline"><h3>Inside the 24-post set</h3><span>07 illustrated encounters · 17 archive entries</span></div>
+      <div class="archive-topline"><h3>Inside the 24-post set</h3><span>07 illustrated encounters · 02 extended archive accounts · 15 shorter entries</span></div>
       <div id="archive-grid" class="archive-grid"></div>
-      <p class="archive-end">The seven illustrated cases represent different creators. Archive labels are anonymised English topic notes. Internal case identifiers are withheld from this public-facing view. No raw screenshots or identifying accounts are displayed here.</p>
+      <p class="archive-end">The stories come from different creators. Titles are anonymised topic descriptions, not direct quotations. No account handles, source links or original screenshots appear in this public-facing archive.</p>
     </div>
   </div>
  </aside>
+ <section id="short-story-overlay" class="short-story-overlay" role="dialog" aria-modal="true" aria-labelledby="short-story-title" hidden>
+   <div id="short-story-shade" class="short-story-shade"></div>
+   <article class="short-story-sheet">
+     <header class="short-story-header"><span>AN ACCOUNT FROM THE ARCHIVE</span><button id="short-story-close" type="button" aria-label="Close this short account">×</button></header>
+     <div id="short-story-body" class="short-story-body"></div>
+   </article>
+ </section>
+
+ <section id="ending" class="ending" role="dialog" aria-modal="true" aria-labelledby="ending-title" hidden>
+  <div class="ending-inner">
+   <span class="ending-eyebrow">BEHIND THE PERFECT HOME · THE WAY OUT</span>
+   <h2 id="ending-title">What stays <em>with you?</em></h2>
+   <p class="ending-intro">There was no single perfect household behind these doors. The voices you met belong to different creators, and an ordinary object can carry more than one meaning.</p>
+   <div class="ending-notes" aria-label="Questions from the stories"><span>Who receives praise?</span><span>Who feels expected to be perfect?</span><span>Who gets to define herself?</span></div>
+   <p class="ending-question">Which expectations would you carry into your own home — and which would you leave behind?</p>
+   <div class="ending-controls"><button id="ending-archive" type="button">EXPLORE ALL 24 POSTS ↗</button><button class="secondary" id="ending-return" type="button">RETURN TO THE HOUSE ↗</button></div>
+   <p class="ending-disclaimer">24 posts from different creators, reimagined as one home.</p>
+  </div>
+ </section>
+
  <div id="toast" class="toast" aria-live="polite" hidden></div>
  <script src="assets/content.js"></script>
  <script src="assets/app.js"></script>

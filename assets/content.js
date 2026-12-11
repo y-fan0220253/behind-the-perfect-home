@@ -1,24 +1,24 @@
 window.BTPH_CONTENT = {
-"intro": {
-  "title": "Behind the Perfect Home",
-  "paragraphs": [
-    "The homes we grow up in leave traces of the people who cared for us. A familiar corner, a small habit, a gesture repeated until we forget whose hands it came from.",
-    "This little home in China is pieced together from 24 Rednote posts. Each room holds fragments of everyday life, where ordinary objects carry quiet expectations.",
-    "As a young woman from China, I wonder when an act of love becomes something simply expected of us.",
-    "As you wander through these rooms, think of a home you know. What would you carry with you, and what would you leave behind?"
-  ]
-},
+  "intro": {
+    "title": "Behind the Perfect Home",
+    "paragraphs": [
+      "The homes we grow up in leave traces of the people who cared for us. A familiar corner, a small habit, a gesture repeated until we forget whose hands it came from.",
+      "This little home in China is pieced together from 24 Rednote posts. Each room holds fragments of everyday life, where ordinary objects carry quiet expectations.",
+      "As a young woman from China, I wonder when an act of love becomes something simply expected of us.",
+      "As you wander through these rooms, think of a home you know. What would you carry with you, and what would you leave behind?"
+    ]
+  },
   "cases": {
     "C019": {
       "room": "living",
       "art": "C019",
       "object": "The shoe cabinet",
-      "title": "The list that remembers",
+      "title": "The list that keeps a home going",
       "description": "A maintenance tracker sits at the door. Some tasks have not happened yet.",
-      "question": "Who remembers when something needs doing?",
+      "question": "Who remembers and organises the work?",
       "lens": "The list documents remembering, scheduling and coordination. In a reply, the creator says that hiring someone online still leaves the work of organising it.",
       "alternative": "The creator does not state their gender or who manages every household task. Lists may also be a chosen way to reduce stress.",
-      "first": "Air conditioner. Cooker hood. Another little job for later. Who keeps track of it all?",
+      "first": "Appliance repairs, cleaning and maintenance all need remembering. Even hiring someone to do the work involves arranging when it happens.",
       "main": [
         {
           "id": "C019-E02",
@@ -53,8 +53,8 @@ window.BTPH_CONTENT = {
           "treatment": "Paraphrased in Chinese and English"
         }
       ],
-      "comp": "C011",
-      "compText": "From organising maintenance to remembering what to buy",
+      "comp": "C015",
+      "compText": "Another household describes several people helping to maintain their shared space.",
       "caveat": "Creator identity and long-term household division are not established.",
       "id": "C019",
       "images": [
@@ -62,26 +62,27 @@ window.BTPH_CONTENT = {
       ],
       "sourceType": "Creator-edited lifestyle post",
       "unique": "A separate creator and household; this is not the same family as the other rooms.",
-      "tease": "A list by the door knows a surprising amount about a home.",
-      "friendlyReading": "The list remembers what the room cannot. Even booking someone else to do a job takes a person to notice and arrange it.",
-      "friendlyOther": "We don’t know who handles every task here. And for some people, a list is a small relief.",
+      "tease": "A completed repair is easy to see. The list of jobs still waiting is less visible.",
+      "friendlyReading": "This case makes planning and coordination visible as forms of domestic work, even when the practical task is outsourced.",
+      "friendlyOther": "The creator’s gender and the wider household arrangements are not established. This example shows the work of organising, but not who usually carries it.",
       "choices": [
         "The tidy checklist",
         "Who keeps it updated?",
         "The jobs still waiting"
       ],
-      "sticker": "Psst… check the list ✳"
+      "sticker": "Who keeps the list?",
+      "coverDetail": "The creator’s account describes tracking maintenance dates and organising outside help for some tasks."
     },
     "C015": {
       "room": "living",
       "art": "C015",
       "object": "The coffee table",
-      "title": "A tidy room, many hands",
+      "title": "Keeping a home together",
       "description": "The room looks comfortably tidy. The caption tells us more about who participates.",
-      "question": "Who helps keep this home running?",
+      "question": "How is the work shared in this account?",
       "lens": "The creator explicitly describes shared cleaning and one person washing dishes when another cooks. A father also helps his daughter with schoolwork.",
       "alternative": "Photos of a tidy home cannot measure the total work done, and a robot vacuum does not eliminate every cleaning task.",
-      "first": "A cosy living room. Homework on the table. Everything seems to be in its place.",
+      "first": "In this household, the creator describes family members sharing cleaning and dishes, and a father helping with schoolwork.",
       "main": [
         {
           "id": "C015-E03",
@@ -124,7 +125,7 @@ window.BTPH_CONTENT = {
         }
       ],
       "comp": "C003",
-      "compText": "Another account of care and its demands",
+      "compText": "Compare this account of sharing tasks with a mother describing care alongside paid work.",
       "caveat": "A description of shared tasks is not proof of perfectly equal long-term responsibility.",
       "id": "C015",
       "images": [
@@ -132,26 +133,27 @@ window.BTPH_CONTENT = {
       ],
       "sourceType": "Creator-edited lifestyle post",
       "unique": "A separate creator and household; this is not the same family as the other rooms.",
-      "tease": "There might be more than one pair of hands behind this scene.",
-      "friendlyReading": "This creator talks about sharing jobs: cooking, dishes, cleaning and helping with homework. Even a robot vacuum has a part to play.",
-      "friendlyOther": "One tidy photograph can’t tell us exactly how responsibility is shared across the week.",
+      "tease": "Here the account names several people taking part, not just one person doing everything.",
+      "friendlyReading": "This account describes shared participation in domestic work and childcare. It complicates the idea that a single person necessarily maintains every home.",
+      "friendlyOther": "The images and caption do not measure how responsibility is shared over time. A device also needs someone to set it up and maintain it.",
       "choices": [
         "The beautiful room",
         "The family teamwork",
         "What happens off-camera"
       ],
-      "sticker": "Who did what? ✳"
+      "sticker": "Who takes part?",
+      "coverDetail": "The creator describes one person washing dishes when the other cooks. A reply also mentions that a robot vacuum cleans daily."
     },
     "C011": {
       "room": "kitchen",
       "art": "C011",
       "object": "The grocery bags",
-      "title": "A shopping bag full of little things",
+      "title": "More than a shopping list",
       "description": "A mother shops for a family celebration; her video is framed as a happy, polished day.",
-      "question": "What was remembered before the shopping began?",
+      "question": "What do we miss if we see only the mother?",
       "lens": "The creator names her son’s preferences while choosing food. The post makes a moment of remembering visible, while most of the available discussion focuses on fashion and products.",
       "alternative": "Remembering a child’s favourite food does not establish who plans every meal. The creator may genuinely enjoy this outing.",
-      "first": "Milk, snacks and a family gathering tonight. A small shopping trip, with a lot to remember.",
+      "first": "She buys drinks and snacks her son enjoys. In the comments, a reader asks about her handbag—and she joins that conversation too.",
       "main": [
         {
           "id": "C011-E17",
@@ -181,8 +183,8 @@ window.BTPH_CONTENT = {
         {
           "id": "C011-E14",
           "type": "Reader comment",
-          "zh": "看完好想买那只 Balenciaga 包，可颜色实在太难选了！",
-          "en": "Now I want that Balenciaga bag too, but I cannot settle on a colour!",
+          "zh": "看完也想买这样的包，不过还没想好选哪种颜色。",
+          "en": "That bag caught my eye, but I cannot decide which colour to choose.",
           "treatment": "Paraphrased in Chinese and English"
         },
         {
@@ -194,7 +196,7 @@ window.BTPH_CONTENT = {
         }
       ],
       "comp": "C021",
-      "compText": "Another creator takes charge of food, in a different way",
+      "compText": "Another creator presents himself planning, cooking and taking responsibility for the washing up.",
       "caveat": "The footage does not establish who planned the wider gathering or how shopping is usually shared.",
       "id": "C011",
       "images": [
@@ -202,26 +204,27 @@ window.BTPH_CONTENT = {
       ],
       "sourceType": "Creator-edited lifestyle post",
       "unique": "A separate creator and household; this is not the same family as the other rooms.",
-      "tease": "Some of the most important things in the bag are invisible.",
-      "friendlyReading": "She remembers what her son likes while she shops. Meanwhile, the comments drift towards a designer handbag. Both are parts of the same post.",
-      "friendlyOther": "Loving the outing doesn’t tell us who plans every meal or how shopping is shared.",
+      "tease": "Remembering a child’s favourites and sharing personal tastes can belong to the same post.",
+      "friendlyReading": "Care, consumption and self-presentation sit together here. Her interest in fashion is not a distraction from the “real” story; it is also part of the life she chose to share.",
+      "friendlyOther": "Remembering a child’s preferences does not establish who plans every meal. The post also cannot tell us the creator’s private reasons for sharing.",
       "choices": [
         "The groceries",
         "The little favourites",
         "The polished outfit"
       ],
-      "sticker": "Look in the bag ✳"
+      "sticker": "More than one role",
+      "coverDetail": "One viewer notices the shopping choices. Another is interested in fashion. The creator responds to that interest herself."
     },
     "C021": {
       "room": "kitchen",
       "art": "C021",
       "object": "The cooking pan",
-      "title": "Tonight, he’s cooking",
+      "title": "He plans dinner, too",
       "description": "A male creator calls himself a full-time househusband and presents a day of domestic work.",
-      "question": "What does taking responsibility look like here?",
+      "question": "What does taking responsibility include?",
       "lens": "His video shows cooking and several other tasks. Importantly, the creator also describes ordering ingredients ahead of time and taking ownership of washing up.",
       "alternative": "This is a creator’s edited, humorous self-presentation. It does not show every task done by everyone in the household.",
-      "first": "A pan on the stove and a househusband in charge. What else is on his to-do list?",
+      "first": "A man describes himself as a full-time househusband. He shows cooking, says he ordered ingredients in advance, and takes responsibility for the dishes.",
       "main": [
         {
           "id": "C021-E03",
@@ -249,7 +252,7 @@ window.BTPH_CONTENT = {
       ],
       "comments": [],
       "comp": "C011",
-      "compText": "Another way food and care enter everyday lifestyle content",
+      "compText": "Another food-related post brings a mother’s care and personal tastes into the same frame.",
       "caveat": "Employment arrangements and a complete division of labour cannot be established.",
       "id": "C021",
       "images": [
@@ -257,26 +260,29 @@ window.BTPH_CONTENT = {
       ],
       "sourceType": "Creator-edited lifestyle post",
       "unique": "A separate creator and household; this is not the same family as the other rooms.",
-      "tease": "Dinner begins long before the pan gets hot.",
-      "friendlyReading": "He doesn’t just cook. He says he ordered the ingredients beforehand and takes responsibility for washing up, too.",
-      "friendlyOther": "It’s a playful edited video, so we can’t see everything other people do in this household.",
+      "tease": "The planning and the washing-up are part of the account—not just the meal.",
+      "friendlyReading": "This account offers a different way to present domestic responsibility: a man actively taking charge of several parts of the process.",
+      "friendlyOther": "The video is edited and playful. We cannot infer the full division of labour in the household, or assume his experience is typical.",
       "choices": [
         "The dinner",
         "The planning",
         "Who washes up?"
       ],
-      "sticker": "Chef’s little secret ✳"
+      "sticker": "Beyond the pan",
+      "coverDetail": "He describes getting ingredients before cooking and taking ownership of cleaning up afterwards. The post gives these steps a place in the story.",
+      "relatedArchive": "C008",
+      "relatedArchiveText": "Another woman plays with the label of “wife” and how she chooses to present herself."
     },
     "C024": {
       "room": "balcony",
       "art": "C024",
       "object": "The washing machine",
-      "title": "Is the laundry done yet?",
+      "title": "When is the laundry really finished?",
       "description": "A staged comic “housework tutorial” contrasts a partial action with finishing the task.",
-      "question": "Who decides what “finished” means?",
+      "question": "Who notices what remains unfinished?",
       "lens": "The video repeatedly contrasts doing one step with completing a sequence. In its staged scenes, a woman holding a child also reminds the man about unfinished domestic tasks.",
       "alternative": "This is staged comedy, not footage proving how most men behave. The man does carry out some work, including subsequent steps.",
-      "first": "The washing machine is running. Job done… or is it?",
+      "first": "In a staged comedy sketch, he starts the washing. She points out that the clothes still need to be spread out and hung up.",
       "main": [
         {
           "id": "C024-E06",
@@ -312,7 +318,7 @@ window.BTPH_CONTENT = {
         }
       ],
       "comp": "C001",
-      "compText": "Another post, another response to a man hanging laundry",
+      "compText": "In another laundry post, readers judge a man’s effort in contrasting ways.",
       "caveat": "Satire about household behaviour is not evidence about a real couple’s long-term task division.",
       "id": "C024",
       "images": [
@@ -322,26 +328,27 @@ window.BTPH_CONTENT = {
       ],
       "sourceType": "Staged comedy",
       "unique": "A separate creator and household; this is not the same family as the other rooms.",
-      "tease": "One small button, several more steps. The joke is in what comes after.",
-      "friendlyReading": "Pressing start is one part of laundry. Unfolding, hanging and finishing it are other parts. The sketch makes that gap the joke.",
-      "friendlyOther": "This is a comedy sketch, not a record of how every couple does their washing.",
+      "tease": "Completing one step is not the same as taking a task through to the end.",
+      "friendlyReading": "The sketch makes the work of noticing and following up visible. A reader also praises how quickly the man responds, introducing another gendered judgement.",
+      "friendlyOther": "This is performed comedy. It does not document a real couple’s routine or establish how most men behave.",
       "choices": [
         "He started the wash",
         "Who finishes it?",
         "The joke itself"
       ],
-      "sticker": "Wait… not yet! ✳"
+      "sticker": "Who finishes it?",
+      "coverDetail": "The joke depends on the difference between beginning a task and completing all its steps. The woman is shown identifying what still needs doing."
     },
     "C001": {
       "room": "balcony",
       "art": "C001",
       "object": "The clothes rail",
-      "title": "The very unusual clothes hanger",
+      "title": "More than a clever way to hang washing",
       "description": "A creator films a husband hanging clothes in an unusual, humorous way.",
-      "question": "Who is judging the way he does it?",
+      "question": "Why is his effort judged against other men?",
       "lens": "The creator frames the behaviour humorously. Comments disagree: some find it practical, some worry about the result, and others compare him to other men.",
       "alternative": "The footage shows a husband actually hanging clothes. It cannot reveal who handles laundry across the rest of the week.",
-      "first": "He is hanging the clothes. The hanger is in his mouth. You might need a second look.",
+      "first": "He hangs up the washing using a rather unusual method. In the comments, someone praises him by comparing his effort with that of other men.",
       "main": [
         {
           "id": "C001-E01",
@@ -390,8 +397,8 @@ window.BTPH_CONTENT = {
           "treatment": "Paraphrased in Chinese and English"
         }
       ],
-      "comp": "C024",
-      "compText": "A staged video asks what completing a task entails",
+      "comp": "C003",
+      "compText": "A man is praised for doing the washing; a mother describes letting go of a standard of perfection.",
       "caveat": "Humour and readers’ judgments do not establish a family’s lasting division of work.",
       "id": "C001",
       "images": [
@@ -399,26 +406,27 @@ window.BTPH_CONTENT = {
       ],
       "sourceType": "Creator-edited lifestyle post",
       "unique": "A separate creator and household; this is not the same family as the other rooms.",
-      "tease": "There is more than one way to hang a shirt, apparently.",
-      "friendlyReading": "A funny way to hang laundry gets very different reactions. Some readers cheer him on; others wonder about the result.",
-      "friendlyOther": "He is doing the laundry here. The clip doesn’t show who handles it the rest of the week.",
+      "tease": "It is the comparison in the comments—not only the hanger—that matters here.",
+      "friendlyReading": "The reader’s praise provides a specific example of a gendered standard for evaluating housework. We can see that judgement in the response to this post.",
+      "friendlyOther": "He is carrying out a household task in this clip. One comment cannot establish how the work is shared in his home or what all viewers think.",
       "choices": [
         "The hanger",
         "His determination",
         "Everyone’s reactions"
       ],
-      "sticker": "Well, that’s a way! ✳"
+      "sticker": "The comment matters",
+      "coverDetail": "A reader explicitly compares his work with what she expects other men to do. Other readers focus on speed or on whether the clothes will crease."
     },
     "C003": {
       "room": "bedroom",
       "art": "C003",
       "object": "The baby’s crib",
-      "title": "Work, baby, repeat",
-      "description": "A new mother describes taking care of a two-month-old baby while working from home.",
-      "question": "Whose time is being rearranged?",
+      "title": "When does a mother get to stop being perfect?",
+      "description": "A new mother describes taking care of a young baby while working from home.",
+      "question": "What standard is she trying to leave behind?",
       "lens": "The creator describes working in fragments of time and rejecting the need for a perfect image of motherhood. Readers also express concern about coping.",
       "alternative": "Her statement that she can balance the two is about her own situation, not proof that this works for everyone.",
-      "first": "A laptop stays open beside a sleeping baby. The day is split into tiny moments.",
+      "first": "She works while caring for her baby and describes learning not to demand perfection from herself in paid work and motherhood.",
       "main": [
         {
           "id": "C003-E02",
@@ -467,8 +475,8 @@ window.BTPH_CONTENT = {
           "treatment": "Paraphrased in Chinese and English"
         }
       ],
-      "comp": "C015",
-      "compText": "A different creator describes care as shared",
+      "comp": "C001",
+      "compText": "Compare her effort to meet a standard with the praise a man receives for hanging washing.",
       "caveat": "This is a self-described moment in one creator’s experience, not a measure of all unpaid work.",
       "id": "C003",
       "images": [
@@ -476,15 +484,18 @@ window.BTPH_CONTENT = {
       ],
       "sourceType": "Creator-edited lifestyle post",
       "unique": "A separate creator and household; this is not the same family as the other rooms.",
-      "tease": "A quiet room can still hold a very busy day.",
-      "friendlyReading": "She describes fitting work into the gaps around caring for her two-month-old baby, without pretending that perfect motherhood is the goal.",
-      "friendlyOther": "This is one mother’s experience, not a recipe that works for everyone.",
+      "tease": "The pressure she describes is about more than finding time in the day.",
+      "friendlyReading": "This mother describes a standard she is trying to release herself from. Her words make the expectation of being both a capable worker and a capable mother visible.",
+      "friendlyOther": "Her account does not identify who set that standard. It is one person’s experience, not a model of how every woman manages work and care.",
       "choices": [
         "The sleeping baby",
         "The open laptop",
         "Who gets a break?"
       ],
-      "sticker": "A day in fragments ✳"
+      "sticker": "What is expected?",
+      "coverDetail": "She fits work into periods when her baby sleeps. She also writes about accepting imperfection, while readers share their own worries about caring for a child.",
+      "relatedArchive": "C013",
+      "relatedArchiveText": "Another mother reflects on the freedom she felt she had lost—and later rethought."
     }
   },
   "archive": [
@@ -546,11 +557,12 @@ window.BTPH_CONTENT = {
     },
     {
       "id": "C008",
-      "theme": "The ideal wife label and self-definition",
+      "theme": "Marriage, humour and self-definition",
       "role": "Counterexample",
       "insight": "Married style identity alongside an account of a caring husband",
       "room": "Kitchen & dining",
-      "featured": false
+      "featured": false,
+      "shortStory": true
     },
     {
       "id": "C009",
@@ -586,11 +598,12 @@ window.BTPH_CONTENT = {
     },
     {
       "id": "C013",
-      "theme": "Motherhood, freedom and the meaning of care",
+      "theme": "Motherhood, freedom and ambivalence",
       "role": "Key case / alternative reading",
       "insight": "Restrictions on freedom and a renewed sense of self",
       "room": "Entrance",
-      "featured": false
+      "featured": false,
+      "shortStory": true
     },
     {
       "id": "C014",
@@ -680,5 +693,51 @@ window.BTPH_CONTENT = {
       "room": "Balcony (suggested: clothes rail or laundry basket; linked to entrance, kitchen and living room)",
       "featured": true
     }
-  ]
+  ],
+  "archiveStories": {
+    "C008": {
+      "title": "Married, and still defining herself",
+      "subtitle": "A different way to describe being a wife",
+      "room": "Kitchen & dining",
+      "intro": "A woman shares a carefully edited day of baking, looking after plants and spending time at home. She uses a playful married identity that does not fit neatly into the image of the self-sacrificing ideal wife.",
+      "moments": [
+        {
+          "label": "From the post · paraphrased",
+          "en": "She enjoys baking and tending to her plants, then jokes that she has not done anything particularly important despite her busy day.",
+          "zh": "她记录烘焙、照顾植物和居家休息，最后以自嘲的语气说，这一天似乎没有做什么特别重要的事。"
+        },
+        {
+          "label": "From the exchange · paraphrased",
+          "en": "In the comments, she playfully describes her own version of married womanhood and suggests that her husband takes care of feeding her.",
+          "zh": "在评论交流中，她用轻松的方式定义自己的已婚身份，也提到丈夫会照顾她的饮食。"
+        }
+      ],
+      "reading": "This post presents marriage, leisure and self-expression together. Baking here may be something she chooses to enjoy; a “wife” label alone does not establish that she carries the household’s work.",
+      "limit": "Her post does not establish the couple’s long-term division of responsibilities or their full economic circumstances.",
+      "fromCase": "C021",
+      "fromCaseLabel": "Return to the illustrated househusband story"
+    },
+    "C013": {
+      "title": "Motherhood and the meaning of freedom",
+      "subtitle": "One mother’s changing account of care",
+      "room": "Research archive",
+      "intro": "A mother reflects on how her early experience of caring for a child reduced her sense of freedom. Over time, she describes finding joy and companionship without denying that the work can be difficult.",
+      "moments": [
+        {
+          "label": "From the post · paraphrased",
+          "en": "She recalls exhaustion and physical discomfort after giving birth, when caring for her baby left little room for herself. Her feelings changed as their relationship grew.",
+          "zh": "她回忆产后疲惫和身体不适的阶段，照顾孩子时很难留出属于自己的空间。随着相处和成长，她对这段经历的感受也发生了变化。"
+        },
+        {
+          "label": "From the conversation · paraphrased",
+          "en": "Other mothers respond that their own experience is still difficult or that they have not reached the same sense of happiness. She encourages them to give themselves time.",
+          "zh": "也有母亲在评论中表示，自己目前仍然感到辛苦，还没有体会到同样的幸福。她回应说，可以给自己和孩子更多时间。"
+        }
+      ],
+      "reading": "Motherhood here includes loss, pleasure and changing self-understanding. The comments show that women do not experience the same stage of care in the same way.",
+      "limit": "This one account cannot stand for all mothers. The post does not establish how care is distributed across the household.",
+      "fromCase": "C003",
+      "fromCaseLabel": "Return to the illustrated working-mother story"
+    }
+  }
 };
